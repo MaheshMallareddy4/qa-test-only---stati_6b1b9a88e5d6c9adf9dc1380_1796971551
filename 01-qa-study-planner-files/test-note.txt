@@ -1,0 +1,4 @@
+Synthetic QA fixture: no learner data.
+Expected: HTML, CSS and Review sessions appear in order.
+Expected: at widths up to 420px, session times wrap below subjects; on wider screens they appear beside them.
+Inspect the layout at 360px and 960px in a browser. This note defines expected checks, not a claim of execution.
